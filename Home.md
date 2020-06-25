@@ -1,1 +1,1 @@
-****# <p align="center">Welcome To The Study Club
+<h1><p align="center">Welcome To The Study Club
